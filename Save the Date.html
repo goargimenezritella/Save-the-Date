@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carla & Goar - Save the Date</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@300&display=swap" rel="stylesheet">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        height:100vh;
+        background:url('foto.jpg') no-repeat center center/cover;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        position:relative;
+        overflow:hidden;
+    }
+
+    /* Oscurecer imagen suavemente */
+    body::before{
+        content:"";
+        position:absolute;
+        inset:0;
+        background:rgba(0,0,0,0.45);
+    }
+
+    .contenido{
+        position:relative;
+        color:white;
+        animation:fadeIn 3s ease forwards;
+        opacity:0;
+        padding:20px;
+    }
+
+    .nombres{
+        font-family:'Great Vibes', cursive;
+        font-size:5rem;
+        background:linear-gradient(45deg,#d4af37,#fff5c3,#d4af37);
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        margin-bottom:10px;
+    }
+
+    .amp{
+        font-size:4rem;
+    }
+
+    .save{
+        font-family:'Playfair Display', serif;
+        font-size:2rem;
+        letter-spacing:4px;
+        margin-top:20px;
+    }
+
+    .fecha{
+        font-family:'Playfair Display', serif;
+        font-size:2.5rem;
+        letter-spacing:6px;
+        margin-top:15px;
+    }
+
+    .linea{
+        width:180px;
+        height:1px;
+        background:white;
+        margin:20px auto;
+        opacity:0.7;
+    }
+
+    @keyframes fadeIn{
+        to{opacity:1;}
+    }
+
+    @media(max-width:768px){
+        .nombres{font-size:3rem;}
+        .save{font-size:1.3rem;}
+        .fecha{font-size:1.8rem;}
+    }
+</style>
+</head>
+
+<body>
+
+<div class="contenido">
+    <div class="nombres">Carla <span class="amp">&</span> Goar</div>
+    <div class="linea"></div>
+    <div class="save">Save the Date</div>
+    <div class="fecha">10 · 10 · 2026</div>
+</div>
+
+</body>
+</html>
